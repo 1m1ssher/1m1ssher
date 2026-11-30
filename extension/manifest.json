@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "anime popup for github",
+  "version": "2.0",
+  "description": "Shows an anime-styled popup when a GitHub page loads.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
