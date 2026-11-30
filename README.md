@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/1m1ssher/1m1ssher/main/popup.svg" width="460" alt="system notice popup" />
+
+<br/>
+
 <img src="https://raw.githubusercontent.com/1m1ssher/1m1ssher/main/anime.svg" width="900" alt="animated anime banner" />
 
 <a href="https://github.com/1m1ssher">
